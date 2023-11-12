@@ -1,19 +1,19 @@
-## Огляд
-SaveVid Telegram Bot використовує патерн Reactor для ефективного та асинхронного оброблення подій, отриманих від користувачів через Bot Web-Api. Патерн Reactor дозволяє централізовано обробляти вхідні повідомлення та взаємодіяти з ними шляхом відправки до відповідних обробників.
+## Overview
+SaveVid Telegram Bot uses the Reactor pattern to efficiently and asynchronously process events received from users through the Bot Web-Api. The Reactor pattern allows you to centrally process incoming messages and interact with them by sending them to the appropriate handlers.
 
-## Основні характеристики патерну Reactor в SaveVid Telegram Bot
+## Main features of the Reactor pattern in SaveVid Telegram Bot
 
-### Основний компонент - Bot Web-Api
-Бот використовує Bot Web-Api як центральну точку входу для усіх повідомлень від користувачів. При отриманні повідомлення, Bot Web-Api взаємодіє з патерном Reactor, який демультиплікує вхідні події та направляє їх до відповідних обробників.
+### The main component is the Bot Web-Api
+The bot uses the Bot Web-Api as a central entry point for all messages from users. When a message is received, the Bot Web-Api interacts with the Reactor pattern, which demultiplies incoming events and routes them to the appropriate handlers.
 
-### Реакція на Події
-Патерн Reactor дозволяє асинхронно реагувати на різноманітні події, такі як команди від користувачів (наприклад, `/start`), або отримання посилань для медіа.
+### Reacting to Events
+The Reactor pattern allows you to react asynchronously to various events, such as commands from users (for example, `/start`), or receiving media links.
 
-### Робота з Resolver Web-Api
-Коли Bot Web-Api отримує від користувача посилання для отримання медіа, він відправляє це посилання та інформацію про користувача до Resolver Web-Api. Цей компонент, який працює у Kubernetes кластері з декількома підсистемами, може асинхронно обробляти запити, використовуючи реактивний підхід.
+### Working with the Web-Api Resolver
+When the Web API Bot receives a media link from a user, it sends the link and user information to the Web API Resolver. This component, which runs in a Kubernetes cluster with multiple subsystems, can process requests asynchronously using a reactive approach.
 
-### Асинхронність та Скейлінг
-Використання патерну Reactor в SaveVid Telegram Bot дозволяє асинхронно та ефективно обробляти події, а також масштабувати систему за допомогою Kubernetes. Коли навантаження зростає, Kubernetes автоматично створює нові підсистеми (pods), забезпечуючи гнучкість та ефективне розподілення ресурсів.
+### Asynchronous and Scaling
+Using the Reactor pattern in SaveVid Telegram Bot allows you to process events asynchronously and efficiently, as well as scale the system using Kubernetes. When the load increases, Kubernetes automatically creates new subsystems (pods), providing flexibility and efficient resource allocation.
 
-## Висновки
-Використання патерну Reactor у SaveVid Telegram Bot допомагає створити гнучку та відмінно масштабовану систему, яка ефективно взаємодіє з подіями в Telegram та забезпечує користувачам швидке та якісне отримання медіа-контенту.
+## Conclusions
+The use of the Reactor pattern in SaveVid Telegram Bot helps to create a flexible and perfectly scalable system that effectively interacts with events in Telegram and provides users with fast and high-quality media content.
