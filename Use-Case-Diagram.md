@@ -2,4 +2,4 @@
 
 
 * User communicates with Telegram Bot via commands. For "start" and "get supported media providers" commands Bot will respond with predefined static messages. 
-* If User sends "download" command Bot will download the requested media using the corresponding Provider's API.
+* If User sends link to media Bot will download the requested media using the corresponding Provider's API.
