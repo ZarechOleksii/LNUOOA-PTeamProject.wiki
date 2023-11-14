@@ -11,8 +11,7 @@ This page contains all functional and non-functional requirements of this projec
 | 3 | The User must be able to enter Their prompt to the Bot and get fast answer. The prompt being a URL linking a piece of media from one of the following sources: Instagram, TikTok, YouTube Shorts; The answer being the media at that URL address and it's description. |
 | 4 | The User must be able to see a meaningful message if the prompt is invalid or if the Bot could not provide the media. |
 | 5 | The User must be able to find answers to FAQ by typing the '/help' command. |
-| 6 | The User must be able to contact the Support via the Bot. |
-| 7 | The User must be able to unsubscribe from all the messages from the Bot. |
+| 6 | The User must be able to unsubscribe from all the messages from the Bot. |
 
 ### Non-Functional Requirements
 #### Performance
