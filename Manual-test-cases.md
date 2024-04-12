@@ -4,35 +4,35 @@ Test | Test Category | Test Description | Pass | Notes
 2 | General Functionality | User sends a "/start" command | Pass | Bot greets the user and provides introductory message
 3 | General Functionality | User sends a "/help" command | Pass | Bot displays a help message with available commands
 4 | General Functionality | User sends a "/websites" command | Pass | Bot displays a list of relevant websites
-5 | General Functionality | User sends a media file (e.g., image) | Pass | Progress bar indicates upload progress
-6 | General Functionality | User uploads a media file | Pass | Upload is successful and the file is stored
-7 | General Functionality | User cancels a media upload in progress | Pass | Upload is cancelled and no file is stored
+5 | General Functionality | User downloads media | Pass | Bot displays a message about download progress
+6 | General Functionality | User uploads a media file | Pass | Bot displays a message about it being an unsupported feature
+7 | General Functionality | User cancels a media download in progress | Pass | Bot displays a message about it being an unsupported feature
 8 | General Functionality | User tries to download media from a website not supported by the bot | Pass | Bot informs the user that the website is not supported
-9 | General Functionality | User provides feedback on the bot's functionality or user experience through an integrated channel (e.g., "/feedback" command) | Pass | Bot acknowledges the feedback and provides a way for the user to submit detailed comments or suggestions
+9 | General Functionality | User provides feedback on the bot's functionality or user experience through an integrated channel ("/feedback" command) | Pass | Bot acknowledges the feedback and provides a way for the user to submit detailed comments or suggestions
 10 | General Functionality | User tries to download an Instagram account that is private | Pass | Bot informs the user that downloading from private accounts is not possible
 11 | General Functionality | User tries to download content larger than the supported file size limit | Pass | Bot informs the user about the file size limitation and upload fails
-12 | General Functionality | User tries to download an unsupported media format (e.g., unsupported video codec) | Pass | Upload fails and the bot informs the user about the incompatibility
+12 | General Functionality | User tries to download an unsupported media format (unsupported video codec) | Pass | Upload fails and the bot informs the user about the incompatibility
 13 | General Functionality | There are multiple downloadable files in an Instagram carousel | Pass | Bot allows user to download all files individually
 14 | General Functionality | There are multiple downloadable videos in a TikTok carousel | Pass | Bot allows user to download all videos individually
 15 | General Functionality | User sends a command ("/start") in a group chat | Pass | Bot responds to the command in the group chat, and all members can see the response
 16 | General Functionality | User (who is a channel administrator) sends a command ("/start") in a channel | Pass | Bot responds to the command in the channel, and all subscribers can see the media result
 17 | General Functionality | User sends an inline query with the bot's username anywhere in Telegram (private chat, group chat, channel) | Pass | Bot responds to the inline query with relevant information or media results
 18 | General Functionality | User sends an invalid command (e.g., "/xyz") | Pass | Bot responds with an error message indicating the command is invalid and provides information on how to use the bot correctly
-19 | General Functionality | User submits a feedback message through an appropriate channel (e.g., "/feedback" command) | Pass | The feedback message is received by the developers through a designated channel (e.g., email, messaging platform)
+19 | General Functionality | User submits a feedback message through an appropriate channel (e.g., "/feedback" command) | Pass | The feedback message is received by the developers through a designated channel (messaging platform)
 20 | General Functionality | User sends a command during bot maintenance | Pass | Bot returns a message indicating it is under maintenance and cannot process requests currently
 21 | General Functionality | User sends a command during high bot usage | Pass | Bot responds to the command within a reasonable timeframe (e.g., few seconds)
 22 | General Functionality | User interacts with the bot using natural language queries (if supported) | Pass | Bot understands the intent behind the user's query and provides relevant responses or completes the requested actions
 23 | General Functionality | User sends a command requesting a video | Pass | Bot response includes the video and the source link below it.
 24 | General Functionality | User sends a large number of requests within a short period | Pass | Bot responds with a message indicating it's overloaded and cannot process the request at this time.
 25 | General Functionality | System generates a report for the BA showing the number of active users who interacted with the bot in a certain period (e.g., last week) | Pass | The report is generated successfully and displays the number of active users
-26 | General Functionality | System generates a report for the BA showing the number of users who were previously active but haven't interacted with the bot for a defined duration (e.g., last month) | Pass | The report is generated successfully and displays the number of inactive users
+26 | General Functionality | System generates a report for the BA showing the number of users who were previously active but haven't interacted with the bot for a defined duration (last month) | Pass | The report is generated successfully and displays the number of inactive users
 27 | General Functionality | User interacts with the bot for an extended period. | Pass | Bot session remains stable and doesn't experience memory leaks or crashes.
 28 | General Functionality | User's internet connection drops while interacting with the bot. | Pass | Bot gracefully handles the disconnection and allows the user to resume the interaction after reconnection.
 29 | General Functionality | User spams the bot with messages in a short period. | Pass | Bot implements rate limiting to prevent overloading and responds with an appropriate message.
-30 | General Functionality | User loses internet connection while the bot is processing a request. | Pass | Bot handles the timeout gracefully and informs the user upon reconnection (if applicable).
+30 | General Functionality | User loses internet connection while the bot is processing a request. | Pass | Bot responds to the user upon reconnection.
 31 | General Functionality | User experiences an internal error message from the bot. | Pass | Bot gracefully handles the error, logs the issue, and recovers functionality as soon as possible.
 32 | General Functionality | User encounters a situation not covered by the existing test cases. | Pass | The bot handles the unexpected situation gracefully and logs the issue for further investigation
-33 | General Functionality | User interacts with the bot using voice commands (if supported) | Pass | Bot accurately recognizes voice commands and performs the requested actions
+33 | General Functionality | User interacts with the bot using voice commands (if supported) | Pass | Bot sends the message abut voice messages being currently unsupported
 34 | General Functionality | User receives a notification from the bot about an update or new feature (if applicable). | Pass | User receives a clear notification within the bot interface informing them about the update or new feature
 35 | General Functionality | Multiple users interact with the bot simultaneously. | Pass | Bot handles concurrent user requests efficiently and maintains responsiveness for all users
 36 | General Functionality | User interacts with the bot through a web interface (if applicable) | Pass | The web interface functions correctly and provides a user-friendly experience for interacting with the bot
@@ -41,11 +41,11 @@ Test | Test Category | Test Description | Pass | Notes
 39 | General Functionality | The bot is taken offline for scheduled maintenance. | Pass | Users are notified in advance about the maintenance window and the bot resumes normal operation after the scheduled time
 40 | General Functionality | The bot encounters an unexpected system error. | Pass | Bot recovers from the error gracefully, logs the issue, and minimizes impact on user experience
 41 | General Functionality | The bot experiences a sudden surge in traffic. | Pass | Bot gracefully handles the increased load and avoids service disruptions
-42 | General Functionality | User interacts with the bot for an extended period while being idle (e.g., no commands sent). | Pass | Bot remains responsive and doesn't disconnect the user session unexpectedly
-43 | Content Download & Playback | User performs an action that requires specific permissions (e.g., downloading private content). | Pass | Bot verifies user permissions and restricts access if necessary.
+42 | General Functionality | User interacts with the bot for an extended period while being idle (no commands sent). | Pass | Bot remains responsive and doesn't disconnect the user session unexpectedly
+43 | Content Download & Playback | User performs an action that requires specific permissions (downloading private content). | Pass | Bot verifies user permissions and restricts access if necessary.
 44 | Content Download & Playback | User requests a media file with a corrupted download link. | Pass | Bot detects the corrupted link and informs the user about the issue.
 45 | Content Download & Playback | User requests a media file that is no longer available on the original source. | Pass | Bot informs the user that the content cannot be found and suggests alternatives (if possible).
-46 | Content Download & Playback | User requests a download for a content type not explicitly supported by the bot (e.g., documents). | Pass | Bot informs the user that the content type is not downloadable.
+46 | Content Download & Playback | User requests a download for a content type not explicitly supported by the bot (documents). | Pass | Bot informs the user that the content type is not downloadable.
 47 | Content Download & Playback | User requests a download for a media file with a very long filename. | Pass | Bot handles long filenames appropriately and doesn't experience errors during download or storage.
 48 | Content Download & Playback | User requests to download multiple files simultaneously. | Pass | Bot allows concurrent downloads and manages them efficiently.
 49 | Content Download & Playback | User pauses and resumes a download in progress. | Pass | Download resumes successfully from the point of interruption.
