@@ -1,4 +1,4 @@
-Test | Test Category | Test Description | Pass | Notes
+Test | Test Category | Test Description | Pass/Fail | Expected result
 -- | -- | -- | -- | --
 1 | General Functionality | User sends a message to the bot | Pass | Message is received by the bot
 2 | General Functionality | User sends a "/start" command | Pass | Bot greets the user and provides introductory message
