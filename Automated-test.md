@@ -6,7 +6,7 @@ Logic tested | Test name | Scenario quantity
 -- | -- | -- 
 Instagram photo url validation tests | IsValidInstagramPhotoLinkTest | 5
 &nbsp; | IsValidInstagramPhotoUriFailsForInvalidUriTest | 3
-Instagram reel url | validation tests | IsValidInstagramReelLinkTest | 4
+Instagram reel url validation tests | IsValidInstagramReelLinkTest | 4
 &nbsp; | IsValidInstagramReelFailsForInvalidUriTest | 4 
 Tiktok url tests | IsValidTikTokFromMobileLinkTest | 4
 &nbsp; | IsValidTikTokFromMobileFailsForInvalidUriTest | 4
