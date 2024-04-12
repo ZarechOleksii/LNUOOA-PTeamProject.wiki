@@ -3,7 +3,7 @@ Tests for specific solution are named as [SolutionName].Tests.
 Processor and Receiver tests are divided between integration tests and unit tests.
 
 Logic tested | Test name | Scenario quantity
--------------|-----------|
+-- | -- | -- 
 Instagram photo url validation tests | IsValidInstagramPhotoLinkTest | 5
 | IsValidInstagramPhotoUriFailsForInvalidUriTest | 3
 Instagram reel url | validation tests | IsValidInstagramReelLinkTest | 4
