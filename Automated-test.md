@@ -5,11 +5,11 @@ Processor and Receiver tests are divided between integration tests and unit test
 Logic tested | Test name | Scenario quantity
 -- | -- | -- 
 Instagram photo url validation tests | IsValidInstagramPhotoLinkTest | 5
-| IsValidInstagramPhotoUriFailsForInvalidUriTest | 3
+&nbsp; | IsValidInstagramPhotoUriFailsForInvalidUriTest | 3
 Instagram reel url | validation tests | IsValidInstagramReelLinkTest | 4
-| IsValidInstagramReelFailsForInvalidUriTest | 4 
+&nbsp; | IsValidInstagramReelFailsForInvalidUriTest | 4 
 Tiktok url tests | IsValidTikTokFromMobileLinkTest | 4
-| IsValidTikTokFromMobileFailsForInvalidUriTest | 4
-| IsValidTikTokFromPCLinkTest | 4
-| IsValidTikTokFromPCFailsForInvalidLinkTest | 4
-| Overall test cases | 32
+&nbsp; | IsValidTikTokFromMobileFailsForInvalidUriTest | 4
+&nbsp; | IsValidTikTokFromPCLinkTest | 4
+&nbsp; | IsValidTikTokFromPCFailsForInvalidLinkTest | 4
+&nbsp; | Overall test cases | 32
