@@ -10,6 +10,11 @@ Current diagram of jobs happening in the workflow:
 CI includes running of all the tests included in [Tests solution](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/blob/ddf7da304b0a85c160f0de64e1763fc25141ee0d/Tests/AllTests.sln), which should include all test projects contained in [Tests Folder](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/tree/ddf7da304b0a85c160f0de64e1763fc25141ee0d/Tests).
 On the diagram above this happens in "run-tests" job.
 
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/b662d4ff-be85-4765-8f78-ebea62dbe289)
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/a3ce796e-7dca-4ef6-8b15-4ed6f5a83517)
+
+Here we see that tests from all three projects in the solution are run the step and pass successfully.
+
 # CD
 After successfully passing CI, we can deploy the parts to Azure.
 This happens in the build and deploy jobs on the diagram. Build will not be started unless automated tests pass, and deploy will not start unless build passes. 
