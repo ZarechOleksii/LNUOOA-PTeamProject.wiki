@@ -10,10 +10,17 @@ Current diagram of jobs happening in the workflow:
 CI includes running of all the tests included in [Tests solution](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/blob/ddf7da304b0a85c160f0de64e1763fc25141ee0d/Tests/AllTests.sln), which should include all test projects contained in [Tests Folder](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/tree/ddf7da304b0a85c160f0de64e1763fc25141ee0d/Tests).
 On the diagram above this happens in "run-tests" job.
 
-![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/b662d4ff-be85-4765-8f78-ebea62dbe289)
-![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/a3ce796e-7dca-4ef6-8b15-4ed6f5a83517)
+Main is a protected branch, to get your changes in main there is a separate workflow, which runs all the checks you need to complete:
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/9b2b5938-fa98-4bd4-92fd-8c0bf5b04c4a)
 
-Here we see that tests from all three projects in the solution are run the step and pass successfully.
+Without them you will not be able to merge your changes.
+This includes linting, running tests, building and publishing with versioning, gathering code coverage, you can find more info about your stats in the actions tab.
+
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/6d55218d-476b-48a6-8af1-2c346f39f9a2)
+
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/d734b424-6fbd-441b-bbe1-a174a8bd0232)
+
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/8c933718-d900-4495-b640-e5b733d28fc6)
 
 # CD
 After successfully passing CI, we can deploy the parts to Azure.
