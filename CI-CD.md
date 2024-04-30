@@ -22,6 +22,17 @@ This includes linting, running tests, building and publishing with versioning, g
 
 ![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/8c933718-d900-4495-b640-e5b733d28fc6)
 
+Added semantic versioning, it works by adding (MAJOR) or (MINOR) or (PATCH) to your commit messages and is able to automatically keep track of the version.
+Before commit with (MAJOR) message:
+
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/d3731e46-c6c9-42e9-a625-e0c16e1e5481)
+
+
+After commit with (MAJOR) message:
+
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/aaf767e8-29a1-431f-ae39-16ef45e7da62)
+
+
 # CD
 After successfully passing CI, we can deploy the parts to Azure.
 This happens in the build and deploy jobs on the diagram. Build will not be started unless automated tests pass, and deploy will not start unless build passes. 
