@@ -53,7 +53,11 @@ It consists of:
 
 ![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/79bb58ef-fbab-4f1a-b498-2bb1f9da42d2)
 
-* Azure K8S service for processor, which is configured to have Load Balancer and Azure access to Azure Key Vault
+* Azure Container registry, where built processor images are stored;
+
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/a2783758-74b4-4b91-af5a-7a139758e65d)
+
+* Azure K8S service for processor, which is configured to have Load Balancer and Azure access to Azure Key Vault and Container registry;
 
 ![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/6b335a2b-a6a1-4f31-887d-ab9377f578a8)
 
