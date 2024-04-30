@@ -45,3 +45,21 @@ To deploy we login to Azure, get Kubernetes context, and deploy this image to th
 
 Deployment to K8S happens utilizing a [Rolling Update Strategy](https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro/), which is somewhat similar to Blue-Green deployment. This means that the pods in deployment get replaced one by one, meaning that downtime is zero, since Pods are always up and just replace each other.
 
+Deployment process is automated, and happens when changes are merged to the main branch and all the checks are successful.
+
+Deployment environment we have a production Deployment environment, where everything is deployed. 
+It consists of: 
+* Azure Key Vault, where bot token is stored;
+
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/79bb58ef-fbab-4f1a-b498-2bb1f9da42d2)
+
+* Azure K8S service for processor, which is configured to have Load Balancer and Azure access to Azure Key Vault
+
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/6b335a2b-a6a1-4f31-887d-ab9377f578a8)
+
+* Azure Web App Service for receiver, which also has the required access to Key Vault.
+
+![image](https://github.com/ZarechOleksii/LNUOOA-PTeamProject/assets/69851647/0822d2a2-4fe5-475b-9d6b-97a448846e58)
+
+
+
